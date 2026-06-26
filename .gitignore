@@ -1,0 +1,26 @@
+# binary / media assets (too large for git)
+*.jpeg
+*.jpg
+*.png
+*.gif
+*.mp3
+*.mp4
+*.wav
+*.webm
+*.ttf
+*.otf
+*.woff
+*.woff2
+*.pdf
+*.zip
+*.tar.gz
+*.exe
+*.dll
+
+# build output
+build/
+dist/
+__pycache__/
+*.pyc
+.env
+node_modules/

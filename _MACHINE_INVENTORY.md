@@ -1,0 +1,312 @@
+# 全機 Skill 總清冊 (machine-wide)
+
+全機共 **6262** 個 `SKILL.md`,依來源分三類。
+
+## 🟢 個人庫 .agents/skills(已重新分類為 24 類) — 小計 1597
+
+- `~/.agents` — 1593
+- `~/Downloads/skill/AGENT/skills-main/skills-main/.agents` — 1
+- `~/AppData/Local/uv/cache/archive-v0/6A4apLPU9C7nGaPP/fastapi/.agents` — 1
+- `~/AppData/Local/hermes/hermes-agent/venv/Lib/site-packages/fastapi/.agents` — 1
+- `~/.codex/.tmp/plugins/.agents` — 1
+
+## 📦 Downloads 下載包(保留原 repo 結構,未搬動) — 小計 1887
+
+- `~/Downloads/skill/AGENT/antigravity-awesome-skills-main/antigravity-awesome-skills-main` — 1306
+- `~/Downloads/hermes-agent-main/hermes-agent-main` — 89
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main` — 87
+- `~/Downloads/skill/AGENT/claude-skills-main/claude-skills-main` — 66
+- `~/Downloads/open-design-main/open-design-main` — 63
+- `~/Downloads/harness upd/gbrain-master` — 42
+- `~/Downloads/build llm/opennekaise-main/.claude` — 8
+- `~/Downloads/build llm/opennekaise-main/container` — 5
+- `~/Downloads/harness upd/gstack-main/openclaw` — 4
+- `~/Downloads/harness upd/gbrain-master/test/fixtures/openclaw-reference-minimal` — 4
+- `~/Downloads/skill/AGENT/MULIT AGENT/codex-plugin-cc-main/codex-plugin-cc-main/plugins/codex` — 3
+- `~/Downloads/GITHUB/wren-engine-main/wren-engine-main` — 3
+- `~/Downloads/OpenHarness-main/OpenHarness-main/.claude` — 2
+- `~/Downloads/skill/REASERCH/Humanizer-zh-TW-main/Humanizer-zh-TW-main` — 1
+- `~/Downloads/skill/HR/resume-optimization-crew-main/resume-optimization-crew-main` — 1
+- `~/Downloads/skill/HR/resume-assistant-skill-main/resume-assistant-skill-main` — 1
+- `~/Downloads/skill/HR/interview-master-skill-main/interview-master-skill-main` — 1
+- `~/Downloads/skill/HR/CraftMyCV-main/CraftMyCV-main` — 1
+- `~/Downloads/skill/AGENT/skills-main/skills-main` — 1
+- `~/Downloads/open-design-main/open-design-main/node_modules/.pnpm/playwright-core@1.59.1/node_modules/playwright-core/lib/tools/trace` — 1
+- `~/Downloads/open-design-main/open-design-main/node_modules/.pnpm/playwright-core@1.59.1/node_modules/playwright-core/lib/tools/cli-client/skill` — 1
+- `~/Downloads/open-design-main/open-design-main/docs/examples/saas-landing-skill` — 1
+- `~/Downloads/open-design-main/open-design-main/.od/projects/19d4a2c7-c524-4870-9a39-2cbe60eca855/.od-skills/blog-post` — 1
+- `~/Downloads/hermes-agent-main/hermes-agent-main/plugins/google_meet` — 1
+- `~/Downloads/hermes-agent-main/hermes-agent-main/optional-skills/web-development/page-agent` — 1
+- `~/Downloads/hermes-agent-main/hermes-agent-main/optional-skills/security/sherlock` — 1
+- `~/Downloads/hermes-agent-main/hermes-agent-main/optional-skills/security/oss-forensics` — 1
+- `~/Downloads/hermes-agent-main/hermes-agent-main/optional-skills/security/1password` — 1
+- `~/Downloads/hermes-agent-main/hermes-agent-main/optional-skills/research/scrapling` — 1
+- `~/Downloads/hermes-agent-main/hermes-agent-main/optional-skills/research/qmd` — 1
+- `~/Downloads/hermes-agent-main/hermes-agent-main/optional-skills/research/parallel-cli` — 1
+- `~/Downloads/hermes-agent-main/hermes-agent-main/optional-skills/research/gitnexus-explorer` — 1
+- `~/Downloads/hermes-agent-main/hermes-agent-main/optional-skills/research/duckduckgo-search` — 1
+- `~/Downloads/hermes-agent-main/hermes-agent-main/optional-skills/research/drug-discovery` — 1
+- `~/Downloads/hermes-agent-main/hermes-agent-main/optional-skills/research/domain-intel` — 1
+- `~/Downloads/hermes-agent-main/hermes-agent-main/optional-skills/research/bioinformatics` — 1
+- `~/Downloads/hermes-agent-main/hermes-agent-main/optional-skills/productivity/telephony` — 1
+- `~/Downloads/hermes-agent-main/hermes-agent-main/optional-skills/productivity/siyuan` — 1
+- `~/Downloads/hermes-agent-main/hermes-agent-main/optional-skills/productivity/shopify` — 1
+- `~/Downloads/hermes-agent-main/hermes-agent-main/optional-skills/productivity/memento-flashcards` — 1
+- `~/Downloads/hermes-agent-main/hermes-agent-main/optional-skills/productivity/here-now` — 1
+- `~/Downloads/hermes-agent-main/hermes-agent-main/optional-skills/productivity/canvas` — 1
+- `~/Downloads/hermes-agent-main/hermes-agent-main/optional-skills/mlops/whisper` — 1
+- `~/Downloads/hermes-agent-main/hermes-agent-main/optional-skills/mlops/torchtitan` — 1
+- `~/Downloads/hermes-agent-main/hermes-agent-main/optional-skills/mlops/tensorrt-llm` — 1
+- `~/Downloads/hermes-agent-main/hermes-agent-main/optional-skills/mlops/stable-diffusion` — 1
+- `~/Downloads/hermes-agent-main/hermes-agent-main/optional-skills/mlops/slime` — 1
+- `~/Downloads/hermes-agent-main/hermes-agent-main/optional-skills/mlops/simpo` — 1
+- `~/Downloads/hermes-agent-main/hermes-agent-main/optional-skills/mlops/saelens` — 1
+- `~/Downloads/hermes-agent-main/hermes-agent-main/optional-skills/mlops/qdrant` — 1
+- `~/Downloads/hermes-agent-main/hermes-agent-main/optional-skills/mlops/pytorch-lightning` — 1
+- `~/Downloads/hermes-agent-main/hermes-agent-main/optional-skills/mlops/pytorch-fsdp` — 1
+- `~/Downloads/hermes-agent-main/hermes-agent-main/optional-skills/mlops/pinecone` — 1
+- `~/Downloads/hermes-agent-main/hermes-agent-main/optional-skills/mlops/peft` — 1
+- `~/Downloads/hermes-agent-main/hermes-agent-main/optional-skills/mlops/nemo-curator` — 1
+- `~/Downloads/hermes-agent-main/hermes-agent-main/optional-skills/mlops/modal` — 1
+- `~/Downloads/hermes-agent-main/hermes-agent-main/optional-skills/mlops/llava` — 1
+- `~/Downloads/hermes-agent-main/hermes-agent-main/optional-skills/mlops/lambda-labs` — 1
+- `~/Downloads/hermes-agent-main/hermes-agent-main/optional-skills/mlops/instructor` — 1
+- `~/Downloads/hermes-agent-main/hermes-agent-main/optional-skills/mlops/huggingface-tokenizers` — 1
+- `~/Downloads/hermes-agent-main/hermes-agent-main/optional-skills/mlops/hermes-atropos-environments` — 1
+- `~/Downloads/hermes-agent-main/hermes-agent-main/optional-skills/mlops/guidance` — 1
+- `~/Downloads/hermes-agent-main/hermes-agent-main/optional-skills/mlops/flash-attention` — 1
+- `~/Downloads/hermes-agent-main/hermes-agent-main/optional-skills/mlops/faiss` — 1
+- `~/Downloads/hermes-agent-main/hermes-agent-main/optional-skills/mlops/clip` — 1
+- `~/Downloads/hermes-agent-main/hermes-agent-main/optional-skills/mlops/chroma` — 1
+- `~/Downloads/hermes-agent-main/hermes-agent-main/optional-skills/mlops/accelerate` — 1
+- `~/Downloads/hermes-agent-main/hermes-agent-main/optional-skills/migration/openclaw-migration` — 1
+- `~/Downloads/hermes-agent-main/hermes-agent-main/optional-skills/mcp/mcporter` — 1
+- `~/Downloads/hermes-agent-main/hermes-agent-main/optional-skills/mcp/fastmcp` — 1
+- `~/Downloads/hermes-agent-main/hermes-agent-main/optional-skills/health/neuroskill-bci` — 1
+- `~/Downloads/hermes-agent-main/hermes-agent-main/optional-skills/health/fitness-nutrition` — 1
+- `~/Downloads/hermes-agent-main/hermes-agent-main/optional-skills/email/agentmail` — 1
+- `~/Downloads/hermes-agent-main/hermes-agent-main/optional-skills/dogfood/adversarial-ux-test` — 1
+- `~/Downloads/hermes-agent-main/hermes-agent-main/optional-skills/devops/docker-management` — 1
+- `~/Downloads/hermes-agent-main/hermes-agent-main/optional-skills/devops/cli` — 1
+- `~/Downloads/hermes-agent-main/hermes-agent-main/optional-skills/creative/meme-generation` — 1
+- `~/Downloads/hermes-agent-main/hermes-agent-main/optional-skills/creative/concept-diagrams` — 1
+- `~/Downloads/hermes-agent-main/hermes-agent-main/optional-skills/creative/blender-mcp` — 1
+- `~/Downloads/hermes-agent-main/hermes-agent-main/optional-skills/communication/one-three-one-rule` — 1
+- `~/Downloads/hermes-agent-main/hermes-agent-main/optional-skills/blockchain/solana` — 1
+- `~/Downloads/hermes-agent-main/hermes-agent-main/optional-skills/blockchain/base` — 1
+- `~/Downloads/hermes-agent-main/hermes-agent-main/optional-skills/autonomous-ai-agents/honcho` — 1
+- `~/Downloads/hermes-agent-main/hermes-agent-main/optional-skills/autonomous-ai-agents/blackbox` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/plugins/google_meet` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/web-development/page-agent` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/security/sherlock` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/security/oss-forensics` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/security/1password` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/research/searxng-search` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/research/scrapling` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/research/qmd` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/research/parallel-cli` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/research/gitnexus-explorer` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/research/duckduckgo-search` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/research/drug-discovery` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/research/domain-intel` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/research/bioinformatics` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/productivity/telephony` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/productivity/siyuan` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/productivity/shopify` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/productivity/shop-app` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/productivity/memento-flashcards` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/productivity/here-now` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/productivity/canvas` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/mlops/whisper` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/mlops/training/unsloth` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/mlops/training/trl-fine-tuning` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/mlops/training/axolotl` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/mlops/torchtitan` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/mlops/tensorrt-llm` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/mlops/stable-diffusion` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/mlops/slime` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/mlops/simpo` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/mlops/saelens` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/mlops/qdrant` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/mlops/pytorch-lightning` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/mlops/pytorch-fsdp` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/mlops/pinecone` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/mlops/peft` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/mlops/nemo-curator` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/mlops/modal` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/mlops/llava` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/mlops/lambda-labs` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/mlops/instructor` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/mlops/inference/outlines` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/mlops/huggingface-tokenizers` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/mlops/hermes-atropos-environments` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/mlops/guidance` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/mlops/flash-attention` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/mlops/faiss` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/mlops/clip` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/mlops/chroma` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/mlops/accelerate` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/migration/openclaw-migration` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/mcp/mcporter` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/mcp/fastmcp` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/health/neuroskill-bci` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/health/fitness-nutrition` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/finance/pptx-author` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/finance/merger-model` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/finance/lbo-model` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/finance/excel-author` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/finance/dcf-model` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/finance/comps-analysis` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/finance/3-statement-model` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/email/agentmail` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/dogfood/adversarial-ux-test` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/devops/watchers` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/devops/docker-management` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/devops/cli` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/creative/meme-generation` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/creative/kanban-video-orchestrator` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/creative/hyperframes` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/creative/concept-diagrams` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/creative/blender-mcp` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/communication/one-three-one-rule` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/blockchain/solana` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/blockchain/base` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/autonomous-ai-agents/honcho` — 1
+- `~/Downloads/harness upd/hermes-agent-main/hermes-agent-main/optional-skills/autonomous-ai-agents/blackbox` — 1
+- `~/Downloads/harness upd/gstack-main/unfreeze` — 1
+- `~/Downloads/harness upd/gstack-main/sync-gbrain` — 1
+- `~/Downloads/harness upd/gstack-main/skillify` — 1
+- `~/Downloads/harness upd/gstack-main/ship` — 1
+- `~/Downloads/harness upd/gstack-main/setup-gbrain` — 1
+- `~/Downloads/harness upd/gstack-main/setup-deploy` — 1
+- `~/Downloads/harness upd/gstack-main/setup-browser-cookies` — 1
+- `~/Downloads/harness upd/gstack-main/scrape` — 1
+- `~/Downloads/harness upd/gstack-main/review` — 1
+- `~/Downloads/harness upd/gstack-main/retro` — 1
+- `~/Downloads/harness upd/gstack-main/qa-only` — 1
+- `~/Downloads/harness upd/gstack-main/qa` — 1
+- `~/Downloads/harness upd/gstack-main/plan-tune` — 1
+- `~/Downloads/harness upd/gstack-main/plan-eng-review` — 1
+- `~/Downloads/harness upd/gstack-main/plan-devex-review` — 1
+- `~/Downloads/harness upd/gstack-main/plan-design-review` — 1
+- `~/Downloads/harness upd/gstack-main/plan-ceo-review` — 1
+- `~/Downloads/harness upd/gstack-main/pair-agent` — 1
+- `~/Downloads/harness upd/gstack-main/open-gstack-browser` — 1
+- `~/Downloads/harness upd/gstack-main/office-hours` — 1
+- `~/Downloads/harness upd/gstack-main/make-pdf` — 1
+- `~/Downloads/harness upd/gstack-main/learn` — 1
+- `~/Downloads/harness upd/gstack-main/landing-report` — 1
+- `~/Downloads/harness upd/gstack-main/land-and-deploy` — 1
+- `~/Downloads/harness upd/gstack-main/investigate` — 1
+- `~/Downloads/harness upd/gstack-main/health` — 1
+- `~/Downloads/harness upd/gstack-main/guard` — 1
+- `~/Downloads/harness upd/gstack-main/gstack-upgrade` — 1
+- `~/Downloads/harness upd/gstack-main/freeze` — 1
+- `~/Downloads/harness upd/gstack-main/document-release` — 1
+- `~/Downloads/harness upd/gstack-main/devex-review` — 1
+- `~/Downloads/harness upd/gstack-main/design-shotgun` — 1
+- `~/Downloads/harness upd/gstack-main/design-review` — 1
+- `~/Downloads/harness upd/gstack-main/design-html` — 1
+- `~/Downloads/harness upd/gstack-main/design-consultation` — 1
+- `~/Downloads/harness upd/gstack-main/cso` — 1
+- `~/Downloads/harness upd/gstack-main/context-save` — 1
+- `~/Downloads/harness upd/gstack-main/context-restore` — 1
+- `~/Downloads/harness upd/gstack-main/codex` — 1
+- `~/Downloads/harness upd/gstack-main/careful` — 1
+- `~/Downloads/harness upd/gstack-main/canary` — 1
+- `~/Downloads/harness upd/gstack-main/browser-skills/hackernews-frontpage` — 1
+- `~/Downloads/harness upd/gstack-main/browse` — 1
+- `~/Downloads/harness upd/gstack-main/benchmark-models` — 1
+- `~/Downloads/harness upd/gstack-main/benchmark` — 1
+- `~/Downloads/harness upd/gstack-main/autoplan` — 1
+- `~/Downloads/harness upd/gstack-main` — 1
+- `~/Downloads/graphify-6/graphify-6/graphify/skill.md` — 1
+- `~/Downloads/GITHUB/wren-engine-main/wren-engine-main/skills-archive/wren-usage` — 1
+- `~/Downloads/GITHUB/wren-engine-main/wren-engine-main/skills-archive/wren-sql` — 1
+- `~/Downloads/GITHUB/wren-engine-main/wren-engine-main/skills-archive/wren-quickstart` — 1
+- `~/Downloads/GITHUB/wren-engine-main/wren-engine-main/skills-archive/wren-project` — 1
+- `~/Downloads/GITHUB/wren-engine-main/wren-engine-main/skills-archive/wren-mcp-setup` — 1
+- `~/Downloads/GITHUB/wren-engine-main/wren-engine-main/skills-archive/wren-http-api` — 1
+- `~/Downloads/GITHUB/wren-engine-main/wren-engine-main/skills-archive/wren-generate-mdl` — 1
+- `~/Downloads/GITHUB/wren-engine-main/wren-engine-main/skills-archive/wren-connection-info` — 1
+- `~/Downloads/GITHUB/graphify-3/graphify-3/graphify/skill.md` — 1
+
+## ⚙️ 工具/程式自帶(快取・安裝檔,勿手動更動) — 小計 2778
+
+- `~/AppData/Local/hermes` — 1669
+- `~/AppData/Local/hermes/hermes-agent` — 90
+- `~/.codex/.tmp/plugins/plugins/twilio-developer-kit` — 55
+- `~/.codex/.tmp/plugins/plugins/zoom` — 53
+- `~/.codex/.tmp/plugins/plugins/life-science-research` — 50
+- `~/.codex/.tmp/plugins/plugins/vercel` — 47
+- `~/.codex/vendor_imports` — 39
+- `~/.gemini/config` — 21
+- `~/.codex/.tmp/plugins/plugins/render` — 21
+- `~/.codex/.tmp/plugins/plugins/daloopa` — 21
+- `~/.codex/.tmp/plugins/plugins/shopify` — 20
+- `~/.codex/.tmp/plugins/plugins/ngs-analysis` — 18
+- `~/.codex/.tmp/plugins/plugins/build-web-data-visualization` — 18
+- `~/.codex/plugins/cache/openai-curated-remote/data-analytics/0.1.46-2470779139f2` — 17
+- `~/.local/share/mimocode/compose/0.1.1` — 15
+- `~/.zcode/cli/plugins/cache/zcode-plugins-official/superpowers/5.1.0` — 14
+- `~/.codex/.tmp/plugins/plugins/superpowers` — 14
+- `~/AppData/Local/Programs/Microsoft VS Code/fcf604774b/resources/app/extensions/copilot/assets/prompts` — 13
+- `~/AppData/Local/Programs/Microsoft VS Code/6928394f91/resources/app/extensions/copilot/assets/prompts` — 13
+- `~/.codex/.tmp/plugins/plugins/expo` — 13
+- `~/.codex/.tmp/plugins/plugins/netlify` — 12
+- `~/AppData/Local/Programs/Microsoft VS Code/fcf604774b/resources/app/out/vs/sessions` — 11
+- `~/.codex/plugins/cache/openai-curated/nvidia/3fdeeb49` — 11
+- `~/.codex/plugins/cache/openai-curated/hugging-face/3fdeeb49` — 11
+- `~/.codex/.tmp/plugins/plugins/nvidia` — 11
+- `~/.codex/.tmp/plugins/plugins/hugging-face` — 11
+- `~/.codex/.tmp/plugins/plugins/figma` — 11
+- `~/.codex/.tmp/plugins/plugins/build-macos-apps` — 11
+- `~/AppData/Local/Programs/Microsoft VS Code/6928394f91/resources/app/out/vs/sessions` — 10
+- `~/.codex/.tmp/plugins/plugins/codex-security` — 10
+- `~/.vscode/extensions/ms-python.vscode-python-envs-1.36.0-win32-x64/.github` — 9
+- `~/.gemini/antigravity-ide` — 9
+- `~/.cursor/plugins/cache/cursor-public/figma/3590366424deba5651026319b71b291d10004f1b` — 9
+- `~/.codex/.tmp/plugins/plugins/moody-s` — 9
+- `~/.codex/.tmp/plugins/plugins/game-studio` — 9
+- `~/.codex/.tmp/plugins/plugins/cloudflare` — 9
+- `~/.codex/.tmp/plugins/plugins/build-ios-apps` — 9
+- `~/.antigravity/extensions/ms-python.vscode-python-envs-1.20.1-universal/.github` — 9
+- `~/.gemini/antigravity-ide/plugins/Google.securecoder.securecoder` — 8
+- `~/.codex/.tmp/plugins/plugins/datasite` — 8
+- `~/.codex/.tmp/plugins/plugins/boltz-api-cli` — 8
+- `~/.codex/.tmp/plugins/plugins/teams` — 7
+- `~/.codex/.tmp/plugins/plugins/sharepoint` — 7
+- `~/.codex/.tmp/plugins/plugins/superhuman` — 6
+- `~/.codex/.tmp/plugins/plugins/slack` — 6
+- `~/.codex/.tmp/plugins/plugins/outlook-email` — 6
+- `~/.codex/.tmp/plugins/plugins/outlook-calendar` — 6
+- `~/.codex/.tmp/plugins/plugins/build-web-apps` — 6
+- `~/.codex` — 6
+- `~/.antigravity/extensions/jpantsjoha.c4x-1.3.0-universal/_agents` — 6
+- `~/.codex/plugins/cache/openai-curated-remote/google-drive/0.1.7` — 5
+- `~/.codex/.tmp/plugins/plugins/plugin-eval` — 5
+- `~/.codex/.tmp/plugins/plugins/openai-developers` — 5
+- `~/.codex/.tmp/plugins/plugins/hyperframes` — 5
+- `~/.codex/.tmp/plugins/plugins/google-drive` — 5
+- `~/.codex/.tmp/plugins/plugins/google-calendar` — 5
+- `~/.codex/.tmp/plugins/plugins/deepnote` — 5
+- `~/.codex/.tmp/plugins/plugins/atlassian-rovo` — 5
+- `~/.codex/plugins/cache/openai-curated/notion/3fdeeb49` — 4
+- `~/.codex/plugins/cache/openai-curated/github/3fdeeb49` — 4
+- `~/.codex/plugins/cache/openai-curated-remote/github/0.1.5` — 4
+- `~/.codex/.tmp/plugins/plugins/wix` — 4
+- `~/.codex/.tmp/plugins/plugins/notion` — 4
+- `~/.codex/.tmp/plugins/plugins/mixpanel-headless` — 4
+- `~/.codex/.tmp/plugins/plugins/midpage` — 4
+- `~/.codex/.tmp/plugins/plugins/hubspot` — 4
+- `~/.codex/.tmp/plugins/plugins/github` — 4
+- `~/.codex/.tmp/plugins/plugins/circleci` — 4
+- `~/.codex/.tmp/plugins/plugins/morningstar` — 3
+- `~/.codex/.tmp/plugins/plugins/chronograph-lp` — 3
+- `~/.codex/.tmp/plugins/plugins/canva` — 3
+- `~/.codex/.tmp/plugins/plugins/base44` — 3
+- `~/.codex/.tmp/plugins/plugins/airtable` — 3
+- _(另 186 個工具目錄各含 <3 個,略)_
+
+---
+個人庫逐筆明細見 `_CATALOG.md`;還原見 `_UNDO_manifest.json`。
